@@ -1,7 +1,7 @@
 {
-  "name": "KonradOS — Interactive Developer Portfolio",
+  "name": "KonradOS - Interactive Developer Portfolio",
   "short_name": "KonradOS",
-  "description": "Interactive CLI portfolio of Konrad Malinowski — Full-Stack Engineer & Technical Consultant.",
+  "description": "Interactive CLI portfolio of Konrad Malinowski - Full-Stack / Agentic AI Engineer.",
   "start_url": "/Portfolio/",
   "scope": "/Portfolio/",
   "display": "standalone",

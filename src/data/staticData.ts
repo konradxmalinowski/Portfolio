@@ -1,12 +1,12 @@
 export const whoami = {
   name: 'Konrad Malinowski',
-  role: 'Full-Stack Engineer & Technical Consultant',
-  description: 'I design and build scalable web applications for businesses that need reliable, modern technology solutions.',
+  role: 'Full-Stack / Agentic AI Engineer',
+  description: 'I work with Java, Spring Boot and Angular, build LLM features and test how secure they are.',
   location: 'Zduńska Wola, Poland',
   github: 'https://github.com/konradxmalinowski',
   linkedin: 'https://linkedin.com/in/konradxmalinowski',
   email: 'malinowski.konrad45@gmail.com',
-  status: 'Accepting new projects — response time within 24 hours',
+  status: 'Open to work',
 };
 
 export const skills = {
@@ -18,22 +18,22 @@ export const skills = {
 
 export const experience = [
   {
-    role: 'Junior Full-Stack Engineer',
-    company: 'AIBron',
-    period: 'Jan 2026 – Present',
-    type: 'Contract',
+    role: 'Full-Stack / Agentic AI Engineer',
+    company: 'Aibron',
+    period: 'Jun 2025 - Present',
+    type: 'Freelance',
     location: 'Zduńska Wola · Hybrid',
     description: [
-      'Developing Educomfee — an enterprise-grade application built on a modular, microservices architecture.',
+      'Developing Educomfee - an enterprise-grade application built on a modular, microservices architecture.',
       'Implemented a scalable Spring Boot backend and a modern Angular frontend.',
       'Designed REST APIs, integrated databases, and implemented asynchronous communication between services.',
       'Performed debugging, refactoring, performance optimization, and continuous feature enhancements.',
     ],
   },
   {
-    role: 'Intern Full-Stack Engineer',
-    company: 'AIBron',
-    period: 'Aug 2025 – Jan 2026',
+    role: 'Intern Full-Stack Developer',
+    company: 'Aibron',
+    period: 'Jan 2025 - Jun 2025',
     type: 'Internship',
     location: 'Zduńska Wola · Hybrid',
     description: [
@@ -45,9 +45,9 @@ export const experience = [
     ],
   },
   {
-    role: 'WordPress Developer',
-    company: 'ZSE Zduńska Wola',
-    period: 'May 2023 – Present',
+    role: 'Freelance Web Developer',
+    company: 'Self-employed',
+    period: 'May 2025 - Present',
     type: 'Freelance',
     location: 'Poland · Remote',
     description: [
@@ -63,7 +63,7 @@ export const education = [
   {
     degree: 'Technik Programista',
     school: 'Zespół Szkół Elektronicznych w Zduńskiej Woli',
-    period: 'Sep 2023 – Apr 2028',
+    period: 'Sep 2023 - Apr 2028',
     location: 'Zduńska Wola, Poland',
     qualifications: ['INF.03', 'INF.04'],
     description: [
@@ -82,14 +82,14 @@ export const contact = {
   email: 'malinowski.konrad45@gmail.com',
   github: 'https://github.com/konradxmalinowski',
   linkedin: 'https://linkedin.com/in/konradxmalinowski',
-  availability: 'Accepting new projects. Response time: within 24 hours.',
+  availability: 'Open to work. Email is the fastest way to reach me.',
 };
 
 export const awards = [
   {
-    title: 'APPetyt for studying in Łódź — Finalist',
+    title: 'APPetyt for studying in Łódź - Finalist',
     issuer: 'University of Łódź',
     date: 'Nov 2025',
-    description: 'Competed at Łódź IT Days at the Faculty of Mathematics and Computer Science. Presented a mobile application promoting studying in Łódź — selected as one of 3 finalists out of 13 teams.',
+    description: 'Competed at Łódź IT Days at the Faculty of Mathematics and Computer Science. Presented a mobile application promoting studying in Łódź - selected as one of 3 finalists out of 13 teams.',
   },
 ];

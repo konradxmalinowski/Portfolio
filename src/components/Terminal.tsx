@@ -35,7 +35,7 @@ function levenshtein(a: string, b: string): number {
   return dp[m][n];
 }
 
-const WELCOME = `KonradOS v1.0.0 — Interactive Developer Portfolio
+const WELCOME = `KonradOS v1.0.0 - Interactive Developer Portfolio
 Type "help" to see available commands. Press Tab to autocomplete.
 Tip: type "theme <name>" to change appearance (dark, light, matrix, dracula, nord).`;
 

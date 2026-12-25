@@ -3,7 +3,7 @@
 KonradOS ships with 5 built-in themes. Switch with the `theme <name>` command.  
 The active theme is persisted in `localStorage` under the key `konrados-theme` and survives page reloads.
 
-Themes are implemented as CSS custom properties on the `body[data-theme="..."]` selector — no JavaScript style injection.
+Themes are implemented as CSS custom properties on the `body[data-theme="..."]` selector, no JavaScript style injection.
 
 ---
 
@@ -73,7 +73,7 @@ Pure black background with neon green text. Inspired by The Matrix.
 
 ### `dracula`
 
-The popular Dracula colour scheme — purple and pink accents on a dark blue-grey base.
+The popular Dracula colour scheme, purple and pink accents on a dark blue-grey base.
 
 | Role | Colour |
 |---|---|
@@ -90,7 +90,7 @@ The popular Dracula colour scheme — purple and pink accents on a dark blue-gre
 
 ### `nord`
 
-Inspired by the Nord palette — cool Arctic blues and soft whites.
+Inspired by the Nord palette, cool Arctic blues and soft whites.
 
 | Role | Colour |
 |---|---|

@@ -9,7 +9,7 @@ Everything lives in one Terminal component; data is either static (imported at b
 
 ```
 portfolio/
-├── index.html               # Vite entry point — SEO meta, OG tags, JSON-LD
+├── index.html               # Vite entry point - SEO meta, OG tags, JSON-LD
 ├── vite.config.ts           # Vite + React Compiler config, base: '/Portfolio/'
 ├── tsconfig.app.json        # TypeScript config for src/
 ├── package.json
@@ -23,12 +23,12 @@ portfolio/
 │
 ├── src/
 │   ├── main.tsx             # React DOM root mount
-│   ├── App.tsx              # Thin wrapper — renders <Terminal />
+│   ├── App.tsx              # Thin wrapper, renders <Terminal />
 │   ├── index.css            # All styles + CSS theme variables + syntax highlight vars
 │   ├── App.css              # (unused placeholder)
 │   │
 │   ├── components/
-│   │   ├── Terminal.tsx     # Core component — state, command parser, input
+│   │   ├── Terminal.tsx     # Core component, state, command parser, input
 │   │   └── Line.tsx         # Renders one output line (input/output/error/info)
 │   │
 │   ├── data/
@@ -54,7 +54,7 @@ App
 └── Terminal
     ├── terminal-header      (title bar with traffic-light dots)
     └── terminal-body
-        ├── Line[]           (previous output — read-only)
+        ├── Line[]           (previous output, read-only)
         └── input-row        (live input with autocomplete overlay)
 ```
 
@@ -90,7 +90,7 @@ User presses Enter
         └─ fallback → levenshtein() suggestion + addLine('error', 404 JSON)
 ```
 
-There is no command registry with callbacks — command handling is explicit `if` branches in `handleCommand`. This is intentional (KISS): adding a command means adding one `if` block.
+There is no command registry with callbacks, command handling is explicit `if` branches in `handleCommand`. This is intentional (KISS): adding a command means adding one `if` block.
 
 ---
 
@@ -99,8 +99,8 @@ There is no command registry with callbacks — command handling is explicit `if
 `computeSuggestion(val: string): string` returns the ghost-text suffix to display.
 
 Priority order:
-1. `get /projects/<prefix>` — matches repo names from `getCachedRepos()`
-2. `theme <prefix>` — matches theme names from the `THEMES` constant
+1. `get /projects/<prefix>`: matches repo names from `getCachedRepos()`
+2. `theme <prefix>`: matches theme names from the `THEMES` constant
 3. `get /projects/` prefix expansion (typing `get` → `get /projects/`)
 4. Top-level command name from `COMPLETABLE[]`
 
@@ -118,7 +118,7 @@ When a command is not recognised, `levenshtein(a, b)` is called against every co
 
 Themes are CSS custom properties defined on `body[data-theme="..."]` in `src/index.css`.  
 `Terminal` reads the initial theme from `localStorage`, writes `document.body.dataset.theme` via `useEffect`, and saves back to `localStorage` on every change.  
-No JavaScript style injection — the browser resolves variables natively.
+No JavaScript style injection, the browser resolves variables natively.
 
 Each theme defines base variables (`--bg`, `--body-color`, `--prompt-color`, …) **and** syntax-highlight variables (`--hl-key`, `--hl-str`, `--hl-num`, `--hl-lit`).
 
@@ -145,8 +145,8 @@ Highlighting is applied only to `output` lines. `error` lines render in a single
 
 `src/services/github.ts` exports two functions:
 
-- `getRepos()` — fetches `https://api.github.com/users/konradxmalinowski/repos?per_page=100&sort=updated`, filters out forks, populates a module-level cache with a 60-second TTL, and returns the array. Calls within the TTL window return the cached data synchronously.
-- `getCachedRepos()` — returns the cache or `null` if not yet populated. Used by autocomplete to avoid a network request on Tab press.
+- `getRepos()`: fetches `https://api.github.com/users/konradxmalinowski/repos?per_page=100&sort=updated`, filters out forks, populates a module-level cache with a 60-second TTL, and returns the array. Calls within the TTL window return the cached data synchronously.
+- `getCachedRepos()`: returns the cache or `null` if not yet populated. Used by autocomplete to avoid a network request on Tab press.
 
 The GitHub unauthenticated API limit is 60 requests/hour. The TTL cache ensures at most one request per minute per page load.
 
@@ -161,6 +161,6 @@ npm run deploy   # build + gh-pages -d dist (pushes to gh-pages branch)
 
 `vite.config.ts` sets `base: '/Portfolio/'` so all asset paths are correct under the GitHub Pages sub-path.
 
-Vite uses **Rolldown** internally (Vite 8). The React Compiler Babel preset (`babel-plugin-react-compiler`) is applied via `@rolldown/plugin-babel` — it automatically memoises components and hooks at compile time without `useMemo`/`useCallback` calls in source.
+Vite uses **Rolldown** internally (Vite 8). The React Compiler Babel preset (`babel-plugin-react-compiler`) is applied via `@rolldown/plugin-babel`, it automatically memoises components and hooks at compile time without `useMemo`/`useCallback` calls in source.
 
-The `public/` directory is copied to `dist/` verbatim — this is where `robots.txt`, `sitemap.xml`, and `site.webmanifest` live.
+The `public/` directory is copied to `dist/` verbatim, this is where `robots.txt`, `sitemap.xml`, and `site.webmanifest` live.
