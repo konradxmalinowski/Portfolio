@@ -38,13 +38,13 @@ Returns the developer's personal profile.
 $ whoami
 {
   "name": "Konrad Malinowski",
-  "role": "Full-Stack Engineer & Technical Consultant",
+  "role": "Full-Stack / Agentic AI Engineer",
   "description": "I design and build scalable web applications for businesses that need reliable, modern technology solutions.",
   "location": "Zduńska Wola, Poland",
   "github": "https://github.com/konradxmalinowski",
   "linkedin": "https://linkedin.com/in/konradxmalinowski",
   "email": "malinowski.konrad45@gmail.com",
-  "status": "Accepting new projects — response time within 24 hours"
+  "status": "Accepting new projects, response time within 24 hours"
 }
 ```
 
@@ -123,7 +123,7 @@ $ get /projects/Portfolio --open
 [200 OK] 1ms · source: cache · opened in browser
 ```
 
-**Error — project not found:**
+**Error, project not found:**
 
 ```json
 {
@@ -133,7 +133,7 @@ $ get /projects/Portfolio --open
 }
 ```
 
-**Error — name missing:**
+**Error, name missing:**
 
 ```json
 {
@@ -155,7 +155,7 @@ $ experience
   {
     "role": "Junior Full-Stack Engineer",
     "company": "AIBron",
-    "period": "Jan 2026 – Present",
+    "period": "Jan 2026 - Present",
     "type": "Contract",
     "location": "Zduńska Wola · Hybrid",
     "description": [...]
@@ -163,14 +163,14 @@ $ experience
   {
     "role": "Intern Full-Stack Engineer",
     "company": "AIBron",
-    "period": "Aug 2025 – Jan 2026",
+    "period": "Aug 2025 - Jan 2026",
     "type": "Internship",
     ...
   },
   {
     "role": "WordPress Developer",
     "company": "ZSE Zduńska Wola",
-    "period": "May 2023 – Present",
+    "period": "May 2023 - Present",
     "type": "Freelance",
     ...
   }
@@ -189,7 +189,7 @@ $ education
   {
     "degree": "Technik Programista",
     "school": "Zespół Szkół Elektronicznych w Zduńskiej Woli",
-    "period": "Sep 2023 – Apr 2028",
+    "period": "Sep 2023 - Apr 2028",
     "location": "Zduńska Wola, Poland",
     "qualifications": ["INF.03", "INF.04"],
     "description": [...],
@@ -208,10 +208,10 @@ Returns awards and recognitions.
 $ awards
 [
   {
-    "title": "APPetyt for studying in Łódź — Finalist",
+    "title": "APPetyt for studying in Łódź - Finalist",
     "issuer": "University of Łódź",
     "date": "Nov 2025",
-    "description": "Competed at Łódź IT Days at the Faculty of Mathematics and Computer Science. Presented a mobile application promoting studying in Łódź — selected as one of 3 finalists out of 13 teams."
+    "description": "Competed at Łódź IT Days at the Faculty of Mathematics and Computer Science. Presented a mobile application promoting studying in Łódź, selected as one of 3 finalists out of 13 teams."
   }
 ]
 ```
@@ -275,7 +275,7 @@ $ health
 
 ## `theme`
 
-Without an argument — lists available themes and shows the current one.
+Without an argument, lists available themes and shows the current one.
 
 ```
 $ theme
@@ -285,7 +285,7 @@ $ theme
 }
 ```
 
-With an argument — switches the theme immediately. The selection persists across page reloads via `localStorage`.
+With an argument, switches the theme immediately. The selection persists across page reloads via `localStorage`.
 
 ```
 $ theme matrix
@@ -295,7 +295,7 @@ $ theme matrix
 }
 ```
 
-**Error — unknown theme:**
+**Error, unknown theme:**
 
 ```json
 {

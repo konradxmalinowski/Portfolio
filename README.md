@@ -1,4 +1,4 @@
-<h1 align="center">KonradOS CLI — Interactive Developer Portfolio</h1>
+<h1 align="center">KonradOS CLI - Interactive Developer Portfolio</h1>
 <p align="center">
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white" alt="React 19">
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="License MIT">
 </p>
 <p align="center">
-  An interactive portfolio built as a terminal emulator — visitors type commands and receive structured JSON responses, the same way a developer talks to an API.
+  An interactive portfolio built as a terminal emulator, visitors type commands and receive structured JSON responses, the same way a developer talks to an API.
 </p>
 <p align="center">
   <strong>Live demo:</strong> <a href="https://konradxmalinowski.github.io/Portfolio/">konradxmalinowski.github.io/Portfolio</a>
@@ -17,7 +17,7 @@
 $ whoami
 {
   "name": "Konrad Malinowski",
-  "role": "Full-Stack Engineer & Technical Consultant",
+  "role": "Full-Stack / Agentic AI Engineer",
   "location": "Zduńska Wola, Poland",
   ...
 }
@@ -40,7 +40,7 @@ $ whoami
 
 KonradOS replaces the conventional portfolio page with a fully functional terminal UI. Instead of scrolling through sections, visitors explore the portfolio by typing commands. All responses are structured as JSON, GitHub data is fetched live from the REST API, and the entire experience runs as a static site with zero backend.
 
-The project has no UI library, no state management library, and no CSS framework — only React 19, TypeScript, and plain CSS custom properties.
+The project has no UI library, no state management library, and no CSS framework, only React 19, TypeScript, and plain CSS custom properties.
 
 ---
 
@@ -115,9 +115,9 @@ Type any command and press **Enter**. Press **Tab** to autocomplete. Use **↑ /
 
 ## License
 
-MIT — free to use as a template or inspiration.
+MIT, free to use as a template or inspiration.
 
 ---
 
-**Author:** Konrad Malinowski — Full-Stack Engineer & Technical Consultant  
+**Author:** Konrad Malinowski - Full-Stack / Agentic AI Engineer  
 [github.com/konradxmalinowski](https://github.com/konradxmalinowski) · [linkedin.com/in/konradxmalinowski](https://linkedin.com/in/konradxmalinowski) · malinowski.konrad45@gmail.com

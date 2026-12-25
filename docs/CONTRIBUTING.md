@@ -1,6 +1,6 @@
 # Contributing
 
-This document explains how to run the project locally and how to extend it — adding commands, themes, or static data.
+This document explains how to run the project locally and how to extend it, adding commands, themes, or static data.
 
 ---
 
@@ -28,7 +28,7 @@ npm run deploy   # build + push dist/ to gh-pages branch
 
 ## Adding a command
 
-Commands are handled by explicit `if` branches inside `handleCommand` in `src/components/Terminal.tsx`. There is no dynamic registry — this is intentional (easy to read, easy to debug).
+Commands are handled by explicit `if` branches inside `handleCommand` in `src/components/Terminal.tsx`. There is no dynamic registry, this is intentional (easy to read, easy to debug).
 
 ### 1. Register the command name
 
@@ -66,9 +66,9 @@ Use `addLine(type, content)` where `type` is one of:
 | Type | Appearance |
 |---|---|
 | `'output'` | Coloured block with syntax-highlighted JSON |
-| `'error'` | Red block — for error responses |
-| `'info'` | Italic line — for status messages (e.g. "Fetching…") |
-| `'input'` | Echoed command — added automatically before your handler runs |
+| `'error'` | Red block - for error responses |
+| `'info'` | Italic line - for status messages (e.g. "Fetching…") |
+| `'input'` | Echoed command - added automatically before your handler runs |
 
 ### 4. Update static data (if needed)
 
@@ -79,7 +79,7 @@ If the command returns static data, add it to `src/data/staticData.ts` and impor
 ## Updating personal data
 
 All static content (profile, skills, experience, education, contact, awards) lives in `src/data/staticData.ts`.  
-Edit the exported objects/arrays directly — no other files need to change.
+Edit the exported objects/arrays directly, no other files need to change.
 
 ### Adding an education entry
 
@@ -88,7 +88,7 @@ export const education = [
   {
     degree: 'Bachelor of Computer Science',
     school: 'Example University',
-    period: '2022 – 2026',
+    period: '2022 - 2026',
     location: 'Warsaw, Poland',
     qualifications: [],
     description: [],
@@ -118,7 +118,7 @@ export const awards = [
 ### 1. Define CSS variables
 
 Open `src/index.css` and add a new `[data-theme="..."]` block after the existing themes.  
-Every variable must be present — there is no fallback chain between themes.
+Every variable must be present, there is no fallback chain between themes.
 
 ```css
 [data-theme="solarized"] {
@@ -154,7 +154,7 @@ In `Terminal.tsx`, add the name to the `THEMES` constant:
 const THEMES = ['dark', 'light', 'matrix', 'dracula', 'nord', 'solarized'] as const;
 ```
 
-That's it — tab-completion, the `theme` command, and `localStorage` persistence all pick it up automatically.
+That's it, tab-completion, the `theme` command, and `localStorage` persistence all pick it up automatically.
 
 ### 3. Document it
 
@@ -166,7 +166,7 @@ Add an entry to [THEMES.md](THEMES.md) with the colour table.
 
 - **No comments** unless the reason is non-obvious (a workaround, a hidden constraint).
 - **No new abstractions** unless the same pattern appears 3+ times.
-- **TypeScript** — no `any`. Use `unknown` for genuinely unknown shapes and narrow it.
+- **TypeScript**: no `any`. Use `unknown` for genuinely unknown shapes and narrow it.
 - **Error handling** only at system boundaries: user input and the GitHub API call. Internal logic does not need defensive checks.
 - Command handlers must call `return` after `addLine` to prevent falling through to the 404 error.
-- Keep `handleCommand` as a flat list of `if` blocks — do not introduce a map/registry pattern.
+- Keep `handleCommand` as a flat list of `if` blocks, do not introduce a map/registry pattern.
