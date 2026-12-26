@@ -211,7 +211,7 @@ $ awards
     "title": "APPetyt for studying in Łódź - Finalist",
     "issuer": "University of Łódź",
     "date": "Nov 2025",
-    "description": "Competed at Łódź IT Days at the Faculty of Mathematics and Computer Science. Presented a mobile application promoting studying in Łódź, selected as one of 3 finalists out of 13 teams."
+    "description": "Competed at Łódź IT Days at the Faculty of Mathematics and Computer Science. Presented an Android and iOS app promoting studying in Łódź, selected as one of 3 finalists out of 13 teams."
   }
 ]
 ```
